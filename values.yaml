@@ -8,7 +8,7 @@ image:
   
   pullPolicy: IfNotPresent
  
-  tag: "jenkins-25"
+  tag: "jenkins-17"
 imagePullSecrets: []
 # This is to override the chart name.
 nameOverride: ""
